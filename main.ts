@@ -415,7 +415,7 @@ const pruneEdgeSlice = buildPrune(N_PERM8, N_SLICE_PERM, edge8Move, slicePermMov
 // inside the wall: the budget, not the clock, decides when to stop.
 // ---------------------------------------------------------------------------
 
-const NODE_BUDGET_PER_CUBE = 16000000;
+const NODE_BUDGET_PER_CUBE = 48000000;
 
 type Search = {
   nodes: number;
